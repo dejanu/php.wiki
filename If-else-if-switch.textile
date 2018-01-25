@@ -1,0 +1,80 @@
+If else if and switch
+
+
+// basic if structure
+<pre><code>
+if ($var == 6) {
+
+  // instructiuni PHP
+
+} else if ($var == 5) {
+
+  // instructiuni PHP
+
+} else if ($var == 4) {
+
+  // instructiuni PHP
+
+} else {
+
+  // instructiuni PHP
+
+}
+</code></pre>
+
+// alternative switch structure
+
+<pre><code>
+switch ($var) {
+
+  case 6:
+
+        // instructiuni PHP
+
+        break;
+
+  case 5:
+
+        // instructiuni PHP
+
+        break;
+
+  case 4:
+
+        // instructiuni PHP
+
+        break;
+
+  default:
+
+        // instructiuni PHP
+
+}
+</code></pre>
+
+//multiple instruction for same value
+
+<pre><code>
+switch ($var) {
+
+  case 0:
+
+  case 1:
+
+  case 2:
+
+        // instructiuni PHP
+
+        break;
+
+  case 3:
+
+        // instructiuni PHP
+
+        break;
+
+  default:
+
+        // instructiuni PHP
+}
+</code></pre>
