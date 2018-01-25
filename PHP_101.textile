@@ -1,0 +1,12 @@
+General Info:  
+1. PHP (1994) is a interpreted language, the source code is send as OPCode to the interpreter (Zend Engine);  
+2. The Zend Engine is written in C + Assembly;  
+3. In the case of file which contain only PHP code, the end tag should not be written (<?php ?>);  
+4. String ' ' = are not interpreted vs. " "= is interpreted e.g: <pre><code>echo "Niste ghilimeme ${doi}";</code></pre>  
+5. Array declaration $dict = array('key'=>'value') or $dict = ['key'=>'value',];
+6. Pass by reference:
+<pre><code>$var1 = 'rosu';
+
+$var2 = &var1; // $var2 este tot rosu
+
+$var2 = 'verde'; //rezultă că valoarea pentru $var1 s-a schimbat în 'verde'</code></pre>
