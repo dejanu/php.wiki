@@ -10,3 +10,4 @@ General Info:
 $var2 = &var1; // $var2 este tot rosu
 
 $var2 = 'verde'; //rezultă că valoarea pentru $var1 s-a schimbat în 'verde'</code></pre>
+7. Execute shell commands: <pre><code>echo 'ls -al';</code></pre>
