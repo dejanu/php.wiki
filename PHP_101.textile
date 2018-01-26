@@ -42,3 +42,5 @@ die, exit - Încheie execuția scriptului PHP
 isset - Verifică dacă o variabilă este definită (și valoarea acesteia nu este NULL)
 
 set_time_limit - Setează durata maximă (în secunde) de execuție a scriptului. Dacă scriptul durează mai mult decât numărul de secunde specificat, atunci el va fi întrerupat forțat.
+10.Lamda functions:
+<pre><code>$test = ($sum  < 20) ? 'TRUE :Suma este mai mica de 20' : 'False: suma nu e mai mica decat 20';</code></pre>
