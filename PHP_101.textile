@@ -11,3 +11,18 @@ $var2 = &var1; // $var2 este tot rosu
 
 $var2 = 'verde'; //rezultă că valoarea pentru $var1 s-a schimbat în 'verde'</code></pre>
 7. Execute shell commands: <pre><code>echo 'ls -al';</code></pre>
+8. Args in functions:
+<pre><code>
+func_num_args; //returns the number of args transmitted to the function
+func_get_args; //returns all the arg passed to the function
+func_get_arg($pozition); //returns the argument from the specified position
+
+function meanmed(){
+  $sum =0;
+  for ($i=0;$i<func_num_args();$i++){
+  	$sum+=func_get_arg($i);
+  }
+  echo $sum;
+}
+
+</code></pre>
