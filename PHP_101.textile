@@ -3,7 +3,12 @@ General Info:
 2. The Zend Engine is written in C + Assembly;  
 3. In the case of file which contain only PHP code, the end tag should not be written (<?php ?>);  
 4. String ' ' = are not interpreted vs. " "= is interpreted e.g: <pre><code>echo "Niste ghilimeme ${doi}";</code></pre>  
-5. Array declaration $dict = array('key'=>'value') or $dict = ['key'=>'value',];
+5. Array declaration 
+<pre><code>
+$array_one = array('key'=>'value') or $dict = ['key'=>'value',];
+//search in array => returns true or false
+in_array($needle,$haystack_array) 
+ool array_key_exists ( mixed $key , array $array )
 6. Pass by reference:
 <pre><code>$var1 = 'rosu';
 
@@ -26,3 +31,14 @@ function meanmed(){
 }
 
 </code></pre>
+9.Predfined functions:
+
+print_r - Afișează conținutul unei variabile
+
+var_dump - Afișează conținutul unei variabile cât și tipul acesteia
+
+die, exit - Încheie execuția scriptului PHP
+
+isset - Verifică dacă o variabilă este definită (și valoarea acesteia nu este NULL)
+
+set_time_limit - Setează durata maximă (în secunde) de execuție a scriptului. Dacă scriptul durează mai mult decât numărul de secunde specificat, atunci el va fi întrerupat forțat.
